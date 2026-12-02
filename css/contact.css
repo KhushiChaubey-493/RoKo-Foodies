@@ -1,0 +1,276 @@
+main {
+    min-height: 100vh;
+    margin: 3rem 2rem;
+}
+
+main>h2 {
+    font-size: 14px;
+    color: #ff5722;
+    padding: 2rem;
+    text-align: center;
+}
+
+main .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 4rem;
+}
+
+/* Our Information Section */
+.container .our-info {
+    flex: 1;
+    padding: 1rem 2rem;
+}
+
+.container .our-info h3 {
+    font-size: 23px;
+    margin-bottom: 2rem;
+}
+
+.our-info h3 span {
+    color: #ff5722;
+}
+
+.our-info>p {
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.our-info .contact-box {
+    margin: 2rem 0;
+}
+
+.contact-box .contact-item {
+    margin-bottom: 10px;
+    padding: 1rem 0.5rem;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.contact-box .contact-item:hover {
+    transform: translateY(-3px);
+}
+
+.contact-box .contact-item i {
+    color: #ff5722;
+    font-size: 18px;
+}
+
+.contact-item .flex h5 {
+    font-size: 14px;
+    font-weight: bolder;
+    margin-bottom: 4px;
+}
+
+.contact-item .flex p {
+    font-size: 12px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 5px;
+}
+
+.social-icons i {
+    color: #ff5722;
+    margin: 10px 15px;
+    font-size: 18px;
+    transition: 0.2s ease-in-out;
+}
+
+.social-icons i:hover {
+    cursor: pointer;
+    color: black;
+    transform: translateY(-2px);
+}
+
+/* Form Section */
+
+.form-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-section h4 {
+    font-size: 18px;
+    margin-bottom: 1rem;
+}
+
+.form-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 350px;
+    margin: 20px 10px;
+}
+
+
+
+.form-section form input,
+.form-section form textarea {
+    margin: 10px 0;
+    padding: 10px 12px;
+    width: 350px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.2s ease-in-out;
+}
+
+.form-section form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-section form input:focus,
+.form-section form textarea:focus {
+    border-color: #ff5722;
+}
+
+.form-section form button {
+    margin-top: 1rem;
+    align-self: flex-start;
+    border: none;
+    cursor: pointer;
+}
+
+/* Map Section */
+
+.map {
+    margin: 3rem auto;
+    padding: 1rem;
+    width: 350px;
+}
+
+.map img {
+    display: block;
+    width: 300px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    main {
+        margin: 2rem 1rem;
+    }
+
+    main>h2 {
+        padding: 1rem;
+    }
+
+    main .container {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .container .our-info {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .form-section {
+        width: 100%;
+    }
+
+    .form-section form {
+        width: 350px;
+    }
+
+    .form-section form input,
+    .form-section form textarea {
+        width: 350px;
+    }
+
+    .map {
+        width: 300px;
+        margin: 2rem auto;
+    }
+
+    .map img {
+        width: 300px;
+        height: 450px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    main {
+        margin: 1.5rem 0.8rem;
+    }
+
+    main>h2 {
+        font-size: 13px;
+        padding: 1rem 0;
+    }
+
+    .container .our-info {
+        padding: 1rem 0.5rem;
+    }
+
+    .container .our-info h3 {
+        font-size: 20px;
+    }
+
+    .our-info>p {
+        font-size: 12px;
+    }
+
+    .contact-box .contact-item {
+        padding: 0.8rem;
+        gap: 15px;
+    }
+
+    .contact-box .contact-item i {
+        font-size: 17px;
+    }
+
+    .contact-item .flex h5 {
+        font-size: 13px;
+    }
+
+    .contact-item .flex p {
+        font-size: 11px;
+        word-break: break-word;
+    }
+
+    .form-section {
+        width: 100%;
+    }
+
+    .form-section form {
+        width: 300px;
+    }
+
+    .form-section form input,
+    .form-section form textarea {
+        width: 300px;
+        font-size: 13px;
+    }
+
+    .map {
+        width: 300px;
+        padding: 0;
+    }
+
+    .map img {
+        width: 250px;
+        height: 400px;
+        margin: 0 auto;
+    }
+}

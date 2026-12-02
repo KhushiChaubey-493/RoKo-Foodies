@@ -1,0 +1,1055 @@
+/* =========================================
+   EDIT DISH PAGE
+========================================= */
+
+.edit-dish-main {
+    min-height: calc(100vh - 80px);
+
+    padding: 2rem;
+
+    background-color: #fafafa;
+
+    box-sizing: border-box;
+}
+
+
+.edit-dish-container {
+    width: 100%;
+
+    max-width: 900px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   BACK LINK
+========================================= */
+
+.edit-dish-back {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 1rem;
+
+    color: #ff5722;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.edit-dish-back:hover {
+    color: #e64a19;
+
+    transform: translateX(-2px);
+}
+
+
+.edit-dish-back i {
+    color: inherit;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.edit-dish-header {
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 1rem;
+
+    margin-bottom: 1.5rem;
+}
+
+
+.edit-dish-header h1 {
+    margin: 0 0 0.4rem;
+
+    color: #111;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+}
+
+
+.edit-dish-header p {
+    margin: 0;
+
+    color: #666;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+}
+
+
+.edit-dish-id {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 36px;
+
+    padding: 0.45rem 0.8rem;
+
+    color: #ff5722;
+
+    background-color: #fff8f5;
+
+    border: 1px solid #ffd8cd;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   ALERT
+========================================= */
+
+.form-alert {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 1rem;
+
+    margin-bottom: 1.5rem;
+
+    padding: 1rem 1.2rem;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+}
+
+
+.form-alert-error {
+    color: #721c24;
+
+    background-color: #f8d7da;
+
+    border: 1px solid #f1b0b7;
+}
+
+
+.form-alert-icon {
+    flex-shrink: 0;
+
+    font-size: 20px;
+}
+
+
+.form-alert-icon i {
+    color: #dc3545;
+}
+
+
+.form-alert strong {
+    display: block;
+
+    margin-bottom: 0.4rem;
+}
+
+
+.form-alert ul {
+    margin: 0;
+
+    padding-left: 1.2rem;
+}
+
+
+.form-alert li {
+    margin-bottom: 3px;
+}
+
+
+.form-alert li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   MAIN CARD
+========================================= */
+
+.edit-dish-card {
+    width: 100%;
+
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.07);
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.edit-dish-form {
+    width: 100%;
+}
+
+
+/* =========================================
+   FORM SECTION
+========================================= */
+
+.form-section {
+    padding: 1.5rem;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+
+.form-section:last-of-type {
+    border-bottom: none;
+}
+
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.form-section-header {
+    margin-bottom: 1.4rem;
+
+    padding-bottom: 0.9rem;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+
+.form-section-header h2 {
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    margin: 0 0 0.35rem;
+
+    color: #111;
+
+    font-size: 20px;
+
+    font-weight: 700;
+}
+
+
+.form-section-header h2 i {
+    color: #ff5722;
+
+    font-size: 17px;
+}
+
+
+.form-section-header p {
+    margin: 0;
+
+    color: #777;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   FORM GROUP
+========================================= */
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+
+.form-group:last-child {
+    margin-bottom: 0;
+}
+
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 0.5rem;
+
+    color: #333;
+
+    font-size: 14px;
+
+    font-weight: 700;
+}
+
+
+.required {
+    color: #ff5722;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group textarea,
+.form-group select {
+    width: 100%;
+
+    padding: 0.75rem 0.9rem;
+
+    color: #222;
+
+    background-color: #ffffff;
+
+    border: 1px solid #cccccc;
+
+    border-radius: 7px;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.form-group textarea {
+    resize: vertical;
+
+    min-height: 110px;
+
+    line-height: 1.5;
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #ff5722;
+
+    box-shadow:
+        0 0 0 3px rgba(255, 87, 34, 0.08);
+}
+
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #999;
+}
+
+
+.form-group small {
+    display: block;
+
+    margin-top: 0.4rem;
+
+    color: #888;
+
+    font-size: 12px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================
+   PRICE + RATING GRID
+========================================= */
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 1.25rem;
+}
+
+
+/* =========================================
+   PRICE / RATING INPUT GROUP
+========================================= */
+
+.input-with-icon {
+    display: flex;
+
+    align-items: stretch;
+
+    width: 100%;
+}
+
+
+.input-prefix {
+    width: 48px;
+
+    min-width: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #ff5722;
+
+    background-color: #fff8f5;
+
+    border: 1px solid #cccccc;
+
+    border-right: none;
+
+    border-radius: 7px 0 0 7px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    box-sizing: border-box;
+
+    pointer-events: none;
+}
+
+
+.rating-prefix {
+    font-size: 14px;
+}
+
+
+.rating-prefix i {
+    color: inherit;
+}
+
+
+.input-with-icon input {
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 0.75rem 0.9rem;
+
+    color: #222;
+
+    background-color: #ffffff;
+
+    border: 1px solid #cccccc;
+
+    border-radius: 0 7px 7px 0;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.input-with-icon:focus-within .input-prefix {
+    border-color: #ff5722;
+
+    background-color: #fff4ef;
+}
+
+
+.input-with-icon:focus-within input {
+    border-color: #ff5722;
+
+    box-shadow:
+        0 0 0 3px rgba(255, 87, 34, 0.08);
+}
+
+
+/* =========================================
+   CURRENT IMAGE
+========================================= */
+
+.current-image-box {
+    margin-bottom: 1.2rem;
+
+    padding: 1rem;
+
+    background-color: #fafafa;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 10px;
+}
+
+
+.current-image-content {
+    display: flex;
+
+    align-items: center;
+
+    gap: 1rem;
+}
+
+
+.current-dish-image {
+    width: 130px;
+
+    height: 95px;
+
+    flex-shrink: 0;
+
+    object-fit: cover;
+
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+
+.current-image-content div {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+    min-width: 0;
+}
+
+
+.current-image-content strong {
+    color: #333;
+
+    font-size: 14px;
+}
+
+
+.current-image-content span {
+    color: #777;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   IMAGE UPLOAD
+========================================= */
+
+.image-upload-box {
+    width: 100%;
+
+    box-sizing: border-box;
+}
+
+
+.image-upload-label {
+    min-height: 170px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 1.5rem;
+
+    color: #555;
+
+    background-color: #fffaf8;
+
+    border: 2px dashed #ffb39b;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    text-align: center;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.image-upload-label:hover {
+    background-color: #fff4ef;
+
+    border-color: #ff5722;
+
+    transform: translateY(-1px);
+}
+
+
+.image-upload-icon {
+    width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 0.3rem;
+
+    color: #ffffff;
+
+    background-color: #ff5722;
+
+    border-radius: 50%;
+
+    font-size: 21px;
+}
+
+
+.image-upload-icon i {
+    color: #ffffff;
+}
+
+
+.image-upload-label strong {
+    color: #333;
+
+    font-size: 15px;
+}
+
+
+.image-upload-label span {
+    color: #888;
+
+    font-size: 12px;
+}
+
+
+.image-upload-box input[type="file"] {
+    position: absolute;
+
+    width: 1px;
+
+    height: 1px;
+
+    opacity: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   NEW IMAGE PREVIEW
+========================================= */
+
+.image-preview {
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 1rem;
+}
+
+
+.image-preview:empty {
+    display: none;
+}
+
+
+.image-preview img {
+    width: 180px;
+
+    height: 130px;
+
+    object-fit: cover;
+
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================
+   AVAILABILITY
+========================================= */
+
+.availability-option {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 1rem;
+
+    background-color: #f8faf9;
+
+    border: 1px solid #dceee6;
+
+    border-radius: 9px;
+
+    cursor: pointer;
+}
+
+
+.availability-option input {
+    position: absolute;
+
+    opacity: 0;
+
+    pointer-events: none;
+}
+
+
+.availability-check {
+    width: 25px;
+
+    height: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    color: transparent;
+
+    background-color: #ffffff;
+
+    border: 2px solid #cccccc;
+
+    border-radius: 6px;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.availability-option input:checked~.availability-check {
+    color: #ffffff;
+
+    background-color: #198754;
+
+    border-color: #198754;
+}
+
+
+.availability-check i {
+    color: inherit;
+
+    font-size: 13px;
+}
+
+
+.availability-text {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.availability-text strong {
+    color: #333;
+
+    font-size: 14px;
+}
+
+
+.availability-text small {
+    color: #777;
+
+    font-size: 12px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================
+   FORM ACTIONS
+========================================= */
+
+.form-actions {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 0.75rem;
+
+    padding: 1.3rem 1.5rem;
+
+    background-color: #fafafa;
+
+    border-top: 1px solid #eeeeee;
+}
+
+
+.cancel-btn {
+    min-height: 42px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 0.65rem 1.1rem;
+
+    color: #555;
+
+    background-color: #ffffff;
+
+    border: 1px solid #cccccc;
+
+    border-radius: 7px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    box-sizing: border-box;
+
+    transition:
+        color 0.2s ease,
+        border-color 0.2s ease,
+        background-color 0.2s ease;
+}
+
+
+.cancel-btn i {
+    color: inherit;
+}
+
+
+.cancel-btn:hover {
+    color: #333;
+
+    background-color: #f5f5f5;
+
+    border-color: #aaaaaa;
+}
+
+
+.save-dish-btn {
+    min-height: 42px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 0.65rem 1.2rem;
+
+    border: none;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   RESPONSIVE - 700px
+========================================= */
+
+@media (max-width: 700px) {
+
+    .edit-dish-main {
+        padding: 1.5rem;
+    }
+
+
+    .edit-dish-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .form-grid {
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - 500px
+========================================= */
+
+@media (max-width: 500px) {
+
+    .edit-dish-main {
+        padding: 1rem;
+    }
+
+
+    .edit-dish-header h1 {
+        font-size: 26px;
+    }
+
+
+    .edit-dish-header p {
+        font-size: 14px;
+    }
+
+
+    .form-section {
+        padding: 1rem;
+    }
+
+
+    .form-section-header h2 {
+        font-size: 18px;
+    }
+
+
+    .current-image-content {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .current-dish-image {
+        width: 100%;
+
+        max-width: 220px;
+
+        height: 140px;
+    }
+
+
+    .form-actions {
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+
+        padding: 1rem;
+    }
+
+
+    .cancel-btn,
+    .save-dish-btn {
+        width: 100%;
+    }
+
+
+    .image-upload-label {
+        min-height: 160px;
+
+        padding: 1.5rem;
+    }
+
+}
+
+
+/* =========================================
+   VERY SMALL DEVICES
+========================================= */
+
+@media (max-width: 400px) {
+
+    .edit-dish-main {
+        padding: 0.75rem;
+    }
+
+
+    .form-section {
+        padding: 0.9rem;
+    }
+
+
+    .form-actions {
+        padding: 0.9rem;
+    }
+
+
+    .edit-dish-header h1 {
+        font-size: 24px;
+    }
+
+
+    .current-dish-image {
+        max-width: 100%;
+
+        height: 130px;
+    }
+
+}

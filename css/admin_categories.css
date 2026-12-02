@@ -1,0 +1,420 @@
+/* =========================================================
+   ADMIN CATEGORIES
+   ========================================================= */
+
+/* =========================================================
+   MAIN
+   ========================================================= */
+
+.categories-main {
+    width: 100%;
+    padding: 40px 20px 60px;
+}
+
+.categories-container {
+    width: min(1200px, 100%);
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.admin-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.admin-page-header h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.admin-page-header p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.category-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border-radius: 10px;
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.category-count i {
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   ACTION BAR
+   ========================================================= */
+
+.categories-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.categories-actions .colored-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   CATEGORIES LIST
+   ========================================================= */
+
+.categories-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* =========================================================
+   CATEGORY CARD
+   ========================================================= */
+
+.category-card {
+    display: grid;
+    grid-template-columns: 120px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 20px;
+    padding: 18px;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    border-color: #d7dbe0;
+}
+
+
+/* =========================================================
+   CATEGORY IMAGE
+   ========================================================= */
+
+.category-image {
+    width: 120px;
+    height: 100px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #f3f4f6;
+}
+
+.category-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.category-image-fallback {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    font-size: 30px;
+    color: #9ca3af;
+}
+
+
+/* =========================================================
+   CATEGORY INFORMATION
+   ========================================================= */
+
+.category-info {
+    min-width: 0;
+}
+
+.category-id {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.category-info h2 {
+    margin: 0 0 8px;
+    overflow: hidden;
+    font-size: 21px;
+    line-height: 1.3;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.category-info p {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.category-info p i {
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   CATEGORY ACTIONS
+   ========================================================= */
+
+.category-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 9px;
+    min-width: 100px;
+}
+
+.category-actions a,
+.category-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 38px;
+    padding: 8px 13px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.category-actions form {
+    margin: 0;
+}
+
+.category-actions button {
+    width: 100%;
+}
+
+
+/* =========================================================
+   EDIT BUTTON
+   ========================================================= */
+
+.category-edit-btn {
+    border: 1px solid #dbeafe;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.category-edit-btn:hover {
+    border-color: #bfdbfe;
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+
+/* =========================================================
+   DELETE BUTTON
+   ========================================================= */
+
+.category-delete-btn {
+    border: 1px solid #fee2e2;
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.category-delete-btn:hover {
+    border-color: #fecaca;
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+
+/* =========================================================
+   EMPTY CATEGORIES
+   ========================================================= */
+
+.empty-categories {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 360px;
+    padding: 50px 25px;
+    border: 1px dashed #d1d5db;
+    border-radius: 14px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.empty-categories-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    background: #f3f4f6;
+    color: #9ca3af;
+    font-size: 28px;
+}
+
+.empty-categories h2 {
+    margin: 0 0 8px;
+    font-size: 23px;
+}
+
+.empty-categories p {
+    max-width: 450px;
+    margin: 0 0 22px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #6b7280;
+}
+
+.empty-categories .colored-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .categories-list {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        grid-template-columns: 110px minmax(0, 1fr) auto;
+    }
+
+    .category-image {
+        width: 110px;
+        height: 95px;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    .categories-main {
+        padding: 30px 15px 45px;
+    }
+
+    .admin-page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .admin-page-header h1 {
+        font-size: 27px;
+    }
+
+    .category-count {
+        padding: 10px 14px;
+    }
+
+    .categories-actions {
+        justify-content: flex-start;
+    }
+
+    .categories-actions .colored-btn {
+        width: 100%;
+    }
+
+    .category-card {
+        grid-template-columns: 90px minmax(0, 1fr);
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .category-image {
+        width: 90px;
+        height: 85px;
+    }
+
+    .category-info h2 {
+        font-size: 18px;
+    }
+
+    .category-actions {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+    }
+
+    .empty-categories {
+        min-height: 300px;
+        padding: 40px 20px;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE - SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+    .category-card {
+        grid-template-columns: 1fr;
+    }
+
+    .category-image {
+        width: 100%;
+        height: 170px;
+    }
+
+    .category-info h2 {
+        white-space: normal;
+    }
+
+    .category-actions {
+        grid-template-columns: 1fr;
+    }
+}

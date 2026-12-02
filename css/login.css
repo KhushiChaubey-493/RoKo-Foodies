@@ -1,0 +1,345 @@
+main {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Hero Section */
+.hero {
+    width: 100%;
+    min-height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 40px 6%;
+}
+
+.hero>img {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+}
+
+/* Login card */
+.hero .login {
+    position: absolute;
+    width: 400px;
+    max-width: 40%;
+    top: 50%;
+    right: 10%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.97);
+    padding: 2.5rem 2rem;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    z-index: 2;
+}
+
+.login h4 {
+    font-size: 30px;
+    margin-bottom: 8px;
+    text-align: center;
+    color: #222;
+}
+
+.login h4 span {
+    color: #ff5722;
+}
+
+.login>p {
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 25px;
+    color: rgb(102, 93, 93);
+    line-height: 1.5;
+}
+
+/* Form */
+.login form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login form label {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+
+.login form input[type="email"],
+.login form input[type="password"] {
+    width: 100%;
+    margin: 8px 0 5px;
+    padding: 12px 40px 12px 14px;
+    border: 1px solid #d6d6d6;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: 0.2s ease;
+}
+
+.login form input[type="email"]:focus,
+.login form input[type="password"]:focus {
+    border-color: #ff5722;
+    box-shadow: 0 0 0 2px rgba(255, 87, 34, 0.12);
+}
+
+.login form label i {
+    position: absolute;
+    right: 14px;
+    bottom: 17px;
+    left: auto;
+    color: #ff5722;
+    font-size: 15px;
+}
+
+.login form .remember-me {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #555;
+    cursor: pointer;
+    margin: 2px 0 5px;
+}
+
+.login form .remember-me input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    padding: 0;
+    accent-color: #ff5722;
+    cursor: pointer;
+}
+
+.login form .remember-me span {
+    line-height: 15px;
+}
+
+.login form button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff5722;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login form button:hover {
+    background-color: #e64a19;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(255, 87, 34, 0.3);
+}
+
+.login form+p {
+    margin: 18px 0;
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+}
+
+
+.login h6 {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    color: #555;
+    margin: 10px 0 20px;
+}
+
+.login h6 span {
+    color: #ff5722;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login h6 span:hover {
+    text-decoration: underline;
+}
+
+.privacy {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.privacy i {
+    color: #ff5722;
+    font-size: 14px;
+}
+
+.privacy p {
+    margin: 0;
+    font-size: 11px;
+    color: #888;
+}
+
+/* Hero Lower Content */
+.hero-lower-content {
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-lower-content-item {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero-lower-content-item i {
+    color: #ff5722;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.hero-lower-content-item h6 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.hero-lower-content-item p {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+
+    .hero {
+        padding: 30px 4%;
+    }
+
+    .hero .login {
+        width: 380px;
+        max-width: 45%;
+        right: 6%;
+    }
+
+    .login h4 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: auto;
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 25px;
+    }
+
+    .hero>img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border-radius: 15px;
+    }
+
+    .hero .login {
+        position: relative;
+        top: auto;
+        right: auto;
+        transform: none;
+        width: 100%;
+        max-width: 500px;
+        padding: 2rem 1.5rem;
+        box-sizing: border-box;
+    }
+
+    .login h4 {
+        font-size: 27px;
+    }
+
+    .hero-lower-content {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .hero-lower-content-item {
+        width: 100%;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding: 20px 15px;
+    }
+
+    .hero>img {
+        border-radius: 12px;
+    }
+
+    .hero .login {
+        padding: 1.8rem 1.2rem;
+        border-radius: 14px;
+    }
+
+    .login h4 {
+        font-size: 24px;
+    }
+
+    .login>p {
+        font-size: 12px;
+    }
+
+    .login form input[type="email"],
+    .login form input[type="password"] {
+        padding: 11px 38px 11px 12px;
+    }
+
+    .login form button {
+        padding: 11px;
+    }
+}
+
+@media (max-width: 320px) {
+
+    .hero {
+        padding: 15px 10px;
+    }
+
+    .hero .login {
+        padding: 1.5rem 1rem;
+    }
+
+    .login h4 {
+        font-size: 21px;
+    }
+
+    .login>p {
+        font-size: 11px;
+    }
+}

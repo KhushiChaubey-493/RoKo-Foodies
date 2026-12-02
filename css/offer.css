@@ -1,0 +1,316 @@
+main {
+    padding: 40px 20px 60px;
+    background: #f8f8f8;
+}
+
+/* Heading Section */
+.heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 30px auto 50px;
+}
+
+.heading h1 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.heading h1 span {
+    color: #ff5722;
+}
+
+.heading p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Card Section */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card {
+    position: relative;
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.offer-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.offer-image img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .offer-image img {
+    transform: scale(1.06);
+}
+
+.offer-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 55%, rgba(0, 0, 0, 0.25));
+    pointer-events: none;
+}
+
+
+.discount {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 78px;
+    height: 78px;
+    border-radius: 50%;
+    background: #ff5722;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.2;
+    box-shadow: 0 5px 15px rgba(255, 87, 34, 0.35);
+    z-index: 2;
+}
+
+.discount span {
+    font-size: 13px;
+}
+
+.content {
+    padding: 22px;
+}
+
+.off {
+    color: #222;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.content p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.coupon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 10px 12px;
+    background: #fff4ef;
+    border: 1px dashed #ff5722;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #555;
+}
+
+.coupon span {
+    background: #ff5722;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px 18px;
+    border: 2px solid #ff5722;
+    border-radius: 8px;
+    background: #ff5722;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #ff5722;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* Why choose us Section */
+.offer-benefits {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    margin: 70px auto 40px;
+    padding: 40px 30px;
+    max-width: 1100px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.benefit {
+    flex: 1;
+    text-align: center;
+}
+
+.benefit i {
+    color: #ff5722;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.benefit h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.benefit p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+
+    main {
+        padding: 35px 20px 50px;
+    }
+
+    .heading {
+        margin-bottom: 40px;
+    }
+
+    .heading h1 {
+        font-size: 34px;
+    }
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .offer-benefits {
+        flex-direction: column;
+        gap: 35px;
+        margin: 50px 20px 30px;
+    }
+
+    .benefit {
+        width: 100%;
+    }
+}
+
+@media (max-width: 650px) {
+
+    main {
+        padding: 25px 15px 40px;
+    }
+
+    .heading {
+        margin: 20px auto 35px;
+    }
+
+    .heading h1 {
+        font-size: 28px;
+    }
+
+    .heading p {
+        font-size: 14px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        gap: 22px;
+    }
+
+    .offer-image img {
+        height: 210px;
+    }
+
+    .discount {
+        width: 70px;
+        height: 70px;
+        top: 12px;
+        right: 12px;
+        font-size: 13px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .off {
+        font-size: 19px;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .heading h1 {
+        font-size: 24px;
+    }
+
+    .heading p {
+        font-size: 13px;
+    }
+
+    .offer-image img {
+        height: 190px;
+    }
+
+    .content {
+        padding: 17px;
+    }
+
+    .coupon {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .coupon span {
+        width: 100%;
+        text-align: center;
+    }
+
+}

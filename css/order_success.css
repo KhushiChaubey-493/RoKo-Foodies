@@ -1,0 +1,315 @@
+/* ================================
+   ORDER SUCCESS
+================================ */
+
+main {
+    margin: 2rem;
+}
+
+.success-container {
+    width: 100%;
+    max-width: 700px;
+    margin: 3rem auto 4rem;
+    padding: 3rem;
+    box-sizing: border-box;
+
+    text-align: center;
+
+    background-color: #ffffff;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+/* SUCCESS ICON */
+
+.success-icon {
+    width: 80px;
+    height: 80px;
+
+    margin: 0 auto 1.5rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: #ff5722;
+
+    color: #ffffff;
+
+    font-size: 40px;
+}
+
+
+.success-container h1 {
+    margin-bottom: 1rem;
+
+    font-size: 28px;
+}
+
+
+.success-message {
+    margin-bottom: 2rem;
+
+    color: #555;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+
+
+/* ORDER DETAILS */
+
+.order-details {
+    margin-bottom: 2rem;
+
+    padding: 1.5rem;
+
+    text-align: left;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 10px;
+
+    background-color: #fafafa;
+}
+
+
+.detail-row {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 1rem 0;
+
+    border-bottom: 1px solid #dddddd;
+}
+
+
+.detail-row:last-of-type {
+    border-bottom: none;
+}
+
+
+.detail-row span {
+    color: #555;
+
+    font-size: 15px;
+}
+
+
+.detail-row strong {
+    font-size: 15px;
+
+    text-align: right;
+}
+
+
+.detail-row .amount {
+    color: #ff5722;
+
+    font-size: 18px;
+}
+
+
+.detail-row .status {
+    color: #ff5722;
+}
+
+
+/* DELIVERY ADDRESS */
+
+.delivery-address {
+    margin-top: 1rem;
+
+    padding-top: 1rem;
+
+    border-top: 1px solid #dddddd;
+}
+
+
+.delivery-address span {
+    display: block;
+
+    margin-bottom: 0.6rem;
+
+    font-weight: bold;
+}
+
+
+.delivery-address span i {
+    margin-right: 5px;
+
+    color: #ff5722;
+}
+
+
+.delivery-address p {
+    margin: 0;
+
+    color: #555;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* ACTION BUTTONS */
+
+.success-actions {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 1rem;
+
+    flex-wrap: wrap;
+}
+
+
+.success-actions .colored-btn,
+.secondary-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 0.75rem 1.2rem;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    box-sizing: border-box;
+}
+
+
+.secondary-btn {
+    color: #ff5722;
+
+    background-color: #ffffff;
+
+    border: 1px solid #ff5722;
+
+    transition: 0.3s ease;
+}
+
+
+.secondary-btn:hover {
+    color: #ffffff;
+
+    background-color: #ff5722;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+
+    main {
+        margin: 1.5rem;
+    }
+
+    .success-container {
+        margin: 2rem auto 3rem;
+
+        padding: 2rem;
+    }
+
+    .success-container h1 {
+        font-size: 24px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    main {
+        margin: 1rem;
+    }
+
+    .success-container {
+        margin: 1.5rem auto 2.5rem;
+
+        padding: 1.5rem;
+    }
+
+    .success-icon {
+        width: 65px;
+        height: 65px;
+
+        font-size: 30px;
+    }
+
+    .success-container h1 {
+        font-size: 21px;
+    }
+
+    .success-message {
+        font-size: 14px;
+    }
+
+    .order-details {
+        padding: 1rem;
+    }
+
+    .detail-row {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+    .detail-row strong {
+        text-align: left;
+    }
+
+    .success-actions {
+        flex-direction: column;
+    }
+
+    .success-actions .colored-btn,
+    .secondary-btn {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 350px) {
+
+    .success-container {
+        padding: 1rem;
+    }
+
+    .success-container h1 {
+        font-size: 19px;
+    }
+
+    .order-details {
+        padding: 0.75rem;
+    }
+
+}

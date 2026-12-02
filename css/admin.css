@@ -1,0 +1,543 @@
+/* ================================
+   ADMIN DASHBOARD
+================================ */
+
+main {
+    min-height: 70vh;
+
+    padding: 2rem;
+}
+
+
+.admin-container {
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+}
+
+
+/* ================================
+   PAGE HEADING
+================================ */
+
+.admin-heading {
+    margin-bottom: 2rem;
+}
+
+
+.admin-heading h1 {
+    margin: 0 0 0.4rem;
+
+    font-size: 30px;
+}
+
+
+.admin-heading p {
+    margin: 0;
+
+    color: #666;
+
+    font-size: 15px;
+}
+
+
+/* ================================
+   DASHBOARD STATISTICS
+================================ */
+
+.dashboard-stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 1.2rem;
+
+    margin-bottom: 2.5rem;
+}
+
+
+.stat-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 1rem;
+
+    padding: 1.4rem;
+
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+
+.stat-icon {
+    width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    color: #ffffff;
+
+    background-color: #ff5722;
+
+    border-radius: 10px;
+
+    font-size: 22px;
+}
+
+
+.stat-info {
+    min-width: 0;
+}
+
+
+.stat-info h3 {
+    margin: 0 0 0.3rem;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+.stat-info p {
+    margin: 0;
+
+    color: #666;
+
+    font-size: 14px;
+}
+
+
+/* ================================
+   QUICK ACTIONS
+================================ */
+
+.quick-actions {
+    margin-bottom: 2.5rem;
+}
+
+
+.quick-actions h2 {
+    margin: 0 0 1rem;
+
+    font-size: 22px;
+}
+
+
+.action-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 1rem;
+}
+
+
+.action-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 1rem;
+
+    padding: 1.3rem;
+
+    color: #ff5722;
+
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.08);
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.action-card>i {
+    flex-shrink: 0;
+
+    font-size: 22px;
+}
+
+
+.action-card h3 {
+    margin: 0 0 0.25rem;
+
+    font-size: 17px;
+}
+
+
+.action-card p {
+    margin: 0;
+
+    color: #666;
+
+    font-size: 14px;
+}
+
+
+.action-card:hover {
+    color: #ffffff;
+
+    background-color: #ff5722;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+.action-card:hover p {
+    color: #ffffff;
+}
+
+
+/* ================================
+   RECENT ORDERS
+================================ */
+
+.recent-orders {
+    padding: 1.5rem;
+
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+
+.section-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 1rem;
+
+    margin-bottom: 1rem;
+}
+
+
+.section-header h2 {
+    margin: 0;
+
+    font-size: 22px;
+}
+
+
+.view-all {
+    color: #ff5722;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+
+.view-all:hover {
+    text-decoration: underline;
+}
+
+
+/* ================================
+   ORDERS TABLE
+================================ */
+
+.orders-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+.orders-table {
+    width: 100%;
+
+    min-width: 650px;
+
+    border-collapse: collapse;
+}
+
+
+.orders-table th,
+.orders-table td {
+    padding: 0.9rem;
+
+    text-align: left;
+
+    border-bottom: 1px solid #eeeeee;
+
+    font-size: 14px;
+}
+
+
+.orders-table th {
+    color: #555;
+
+    background-color: #fafafa;
+
+    font-weight: bold;
+}
+
+
+.orders-table td {
+    color: #222;
+}
+
+
+.orders-table tbody tr:hover {
+    background-color: #fafafa;
+}
+
+
+.orders-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ================================
+   STATUS BADGE
+================================ */
+
+.status-badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 0.35rem 0.75rem;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+/* PENDING */
+
+.status-pending {
+    color: #9a6700;
+
+    background-color: #fff3cd;
+}
+
+
+/* CONFIRMED */
+
+.status-confirmed {
+    color: #0c5460;
+
+    background-color: #d1ecf1;
+}
+
+
+/* PREPARING */
+
+.status-preparing {
+    color: #856404;
+
+    background-color: #fff3cd;
+}
+
+
+/* OUT FOR DELIVERY */
+
+.status-out-for-delivery {
+    color: #6f42c1;
+
+    background-color: #e8d9ff;
+}
+
+
+/* DELIVERED */
+
+.status-delivered {
+    color: #155724;
+
+    background-color: #d4edda;
+}
+
+
+/* CANCELLED */
+
+.status-cancelled {
+    color: #721c24;
+
+    background-color: #f8d7da;
+}
+
+
+/* ================================
+   EMPTY ORDERS
+================================ */
+
+.empty-orders {
+    padding: 3rem 1rem;
+
+    text-align: center;
+
+    color: #777;
+}
+
+
+.empty-orders i {
+    display: block;
+
+    margin-bottom: 0.8rem;
+
+    color: #ff5722;
+
+    font-size: 40px;
+}
+
+
+.empty-orders h3 {
+    margin: 0 0 0.4rem;
+
+    color: #222;
+
+    font-size: 18px;
+}
+
+
+.empty-orders p {
+    margin: 0;
+
+    font-size: 14px;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 1000px) {
+
+    .dashboard-stats {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    main {
+        padding: 1.5rem;
+    }
+
+
+    .action-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .section-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    main {
+        padding: 1rem;
+    }
+
+
+    .admin-heading {
+        margin-bottom: 1.5rem;
+    }
+
+
+    .admin-heading h1 {
+        font-size: 25px;
+    }
+
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+
+        gap: 1rem;
+    }
+
+
+    .stat-card {
+        padding: 1.2rem;
+    }
+
+
+    .stat-info h3 {
+        font-size: 22px;
+    }
+
+
+    .quick-actions {
+        margin-bottom: 2rem;
+    }
+
+
+    .recent-orders {
+        padding: 1rem;
+    }
+
+
+    .section-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .orders-table {
+        min-width: 600px;
+    }
+
+}

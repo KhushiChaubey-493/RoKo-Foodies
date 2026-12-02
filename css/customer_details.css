@@ -1,0 +1,868 @@
+/* =========================================
+   CUSTOMER DETAILS PAGE
+========================================= */
+
+.customer-details-main {
+    min-height: 70vh;
+    padding: 2rem;
+    background-color: #fafafa;
+    box-sizing: border-box;
+}
+
+.customer-details-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   GLOBAL CUSTOMER PAGE ICON COLOR
+========================================= */
+
+.customer-details-main i {
+    color: #ff5722;
+}
+
+
+/* =========================================
+   BACK LINK
+========================================= */
+
+.customer-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 1rem;
+
+    color: #ff5722;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.customer-back-link i {
+    color: #ff5722;
+    font-size: 14px;
+}
+
+.customer-back-link:hover {
+    color: #e64a19;
+    transform: translateX(-2px);
+}
+
+.customer-back-link:hover i {
+    color: #e64a19;
+}
+
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.customer-details-header {
+    margin-bottom: 1.5rem;
+}
+
+.customer-details-title h1 {
+    margin: 0 0 0.4rem;
+
+    color: #111;
+
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.customer-details-title p {
+    margin: 0;
+
+    color: #666;
+
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   CUSTOMER PROFILE
+========================================= */
+
+.customer-profile-card {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.07);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.customer-profile-card:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+/* Avatar */
+
+.customer-profile-card .customer-avatar {
+    width: 75px;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background-color: #ff5722;
+    color: #ffffff;
+
+    font-size: 30px;
+}
+
+
+/*
+   IMPORTANT:
+   Avatar icon stays white because it sits
+   on the orange background.
+*/
+
+.customer-profile-card .customer-avatar i {
+    color: #ffffff;
+}
+
+
+/* Profile information */
+
+.customer-profile-info {
+    min-width: 0;
+}
+
+.customer-profile-info h2 {
+    margin: 0 0 0.6rem;
+
+    color: #111;
+
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.customer-profile-info p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin: 0.35rem 0;
+
+    color: #555;
+
+    font-size: 14px;
+}
+
+.customer-profile-info p i {
+    width: 18px;
+    flex: 0 0 18px;
+
+    color: #ff5722;
+
+    text-align: center;
+}
+
+.customer-profile-info p strong {
+    color: #111;
+}
+
+
+/* =========================================
+   CUSTOMER STATISTICS
+========================================= */
+
+.customer-stats {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 1.2rem;
+
+    margin-bottom: 1.5rem;
+}
+
+.customer-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    padding: 1.3rem;
+
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.07);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.customer-stat-card:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+/* Statistic icon */
+
+.customer-stat-icon {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background-color: #ff5722;
+    color: #ffffff;
+
+    font-size: 21px;
+}
+
+.customer-stat-icon i {
+    color: #ffffff;
+}
+
+
+/* Statistic information */
+
+.customer-stat-info {
+    min-width: 0;
+}
+
+.customer-stat-info h3 {
+    margin: 0 0 0.3rem;
+
+    color: #111;
+
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.customer-stat-info p {
+    margin: 0;
+
+    color: #666;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   GENERAL SECTION
+========================================= */
+
+.customer-section {
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+
+    background-color: #ffffff;
+
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.customer-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1rem;
+
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.8rem;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+.customer-section-header h2 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    margin: 0;
+
+    color: #111;
+
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.customer-section-header h2 i {
+    color: #ff5722;
+    font-size: 18px;
+}
+
+.customer-section-header>span {
+    color: #666;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   CUSTOMER INFORMATION
+========================================= */
+
+.customer-information-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 0 30px;
+
+    padding: 14px 0 4px;
+}
+
+.customer-information-item {
+    display: flex;
+    align-items: center;
+
+    min-height: 38px;
+
+    gap: 9px;
+
+    color: #333;
+
+    font-size: 14px;
+}
+
+.customer-information-item i {
+    width: 18px;
+    flex: 0 0 18px;
+
+    color: #ff5722;
+
+    text-align: center;
+    font-size: 14px;
+}
+
+.customer-information-item span {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    color: #666;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.customer-information-item strong {
+    color: #111;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   DELIVERY ADDRESS
+========================================= */
+
+.delivery-address {
+    position: relative;
+
+    margin-top: 1rem;
+    padding: 1rem 1rem 1rem 1.2rem;
+
+    color: #444;
+
+    background-color: #fff8f5;
+
+    border: 1px solid #ffd8cd;
+    border-left: 4px solid #ff5722;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    white-space: pre-line;
+}
+
+.delivery-address i {
+    margin-right: 7px;
+
+    color: #ff5722;
+}
+
+
+/* =========================================
+   ORDER HISTORY TABLE
+========================================= */
+
+.customer-orders-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+
+    border-radius: 8px;
+}
+
+.customer-orders-table {
+    width: 100%;
+
+    min-width: 650px;
+
+    border-collapse: collapse;
+}
+
+.customer-orders-table th,
+.customer-orders-table td {
+    padding: 0.9rem;
+
+    text-align: left;
+
+    border-bottom: 1px solid #eeeeee;
+
+    font-size: 14px;
+}
+
+.customer-orders-table th {
+    color: #555;
+
+    background-color: #fafafa;
+
+    font-weight: 700;
+}
+
+.customer-orders-table tbody tr {
+    transition:
+        background-color 0.2s ease;
+}
+
+.customer-orders-table tbody tr:hover {
+    background-color: #fff8f5;
+}
+
+.customer-orders-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================
+   ORDER ID
+========================================= */
+
+.customer-order-id {
+    color: #222;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   ORDER DATE
+========================================= */
+
+.customer-order-date {
+    color: #555;
+}
+
+
+/* =========================================
+   ORDER AMOUNT
+========================================= */
+
+.customer-order-amount {
+    color: #ff5722;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   ORDER STATUS
+========================================= */
+
+.customer-order-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0.35rem 0.7rem;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   STATUS COLORS
+========================================= */
+
+/* Pending */
+
+.status-pending {
+    color: #9a6700;
+
+    background-color: #fff3cd;
+}
+
+
+/* Confirmed */
+
+.status-confirmed {
+    color: #0c5460;
+
+    background-color: #d1ecf1;
+}
+
+
+/* Preparing */
+
+.status-preparing {
+    color: #856404;
+
+    background-color: #fff3cd;
+}
+
+
+/* Out for Delivery */
+
+.status-out-for-delivery {
+    color: #6f42c1;
+
+    background-color: #e8d9ff;
+}
+
+
+/* Delivered */
+
+.status-delivered {
+    color: #155724;
+
+    background-color: #d4edda;
+}
+
+
+/* Cancelled */
+
+.status-cancelled {
+    color: #721c24;
+
+    background-color: #f8d7da;
+}
+
+
+/* =========================================
+   VIEW ORDER BUTTON
+========================================= */
+
+.view-order-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    padding: 0.45rem 0.75rem;
+
+    color: #ff5722;
+
+    background-color: #ffffff;
+
+    border: 1px solid #ff5722;
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.view-order-btn i {
+    color: #ff5722;
+}
+
+.view-order-btn:hover {
+    color: #ffffff;
+
+    background-color: #ff5722;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 4px 10px rgba(255, 87, 34, 0.20);
+}
+
+.view-order-btn:hover i {
+    color: #ffffff;
+}
+
+
+/* =========================================
+   NO ORDERS
+========================================= */
+
+.customer-no-orders {
+    padding: 3rem 1rem;
+
+    text-align: center;
+
+    color: #777;
+}
+
+.customer-no-orders>i {
+    display: block;
+
+    margin-bottom: 0.8rem;
+
+    color: #ff5722;
+
+    font-size: 38px;
+}
+
+.customer-no-orders h3 {
+    margin: 0 0 0.4rem;
+
+    color: #333;
+
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.customer-no-orders p {
+    margin: 0;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .customer-details-main {
+        padding: 1.5rem;
+    }
+
+    .customer-details-container {
+        max-width: 100%;
+    }
+
+    .customer-stats {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE - 700px
+========================================= */
+
+@media (max-width: 700px) {
+
+    .customer-information-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .customer-profile-card {
+        align-items: flex-start;
+    }
+
+    .customer-information-item {
+        min-height: 36px;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE - 650px
+========================================= */
+
+@media (max-width: 650px) {
+
+    .delivery-address {
+        padding: 14px 15px;
+
+        font-size: 14px;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .customer-details-main {
+        padding: 1rem;
+    }
+
+    .customer-details-title h1 {
+        font-size: 26px;
+    }
+
+    .customer-details-title p {
+        font-size: 14px;
+    }
+
+
+    /* Profile */
+
+    .customer-profile-card {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 1.2rem;
+    }
+
+    .customer-profile-card .customer-avatar {
+        width: 65px;
+        height: 65px;
+
+        font-size: 26px;
+    }
+
+    .customer-profile-info h2 {
+        font-size: 21px;
+    }
+
+
+    /* Statistics */
+
+    .customer-stats {
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+    }
+
+
+    /* Sections */
+
+    .customer-section {
+        padding: 1rem;
+    }
+
+    .customer-section-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 8px;
+    }
+
+    .customer-section-header h2 {
+        font-size: 19px;
+    }
+
+
+    /* Customer information */
+
+    .customer-information-grid {
+        grid-template-columns: 1fr;
+
+        padding-top: 10px;
+    }
+
+
+    /* Table */
+
+    .customer-orders-wrapper {
+        margin-right: -1rem;
+        width: calc(100% + 2rem);
+    }
+}
+
+
+/* =========================================
+   VERY SMALL DEVICES
+========================================= */
+
+@media (max-width: 400px) {
+
+    .customer-details-main {
+        padding: 0.75rem;
+    }
+
+    .customer-details-title h1 {
+        font-size: 23px;
+    }
+
+    .customer-profile-info p {
+        align-items: flex-start;
+
+        word-break: break-word;
+    }
+
+    .customer-profile-card {
+        padding: 1rem;
+    }
+
+    .customer-stat-card {
+        padding: 1rem;
+    }
+
+    .customer-section {
+        padding: 0.9rem;
+    }
+}
